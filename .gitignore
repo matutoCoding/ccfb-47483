@@ -13,6 +13,12 @@ credentials*.json
 .npmrc
 .pypirc
 node_modules/
+dist/
 __pycache__/
 .venv/
 venv/
+# E2E / 自检产物
+scripts/.e2e-profile/
+scripts/shots/
+scripts/e2e-report.json
+*.log

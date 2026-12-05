@@ -1,0 +1,19 @@
+{
+  "name": "latent-fp-sim",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "潜在指纹显现与多波段打光仿真训练系统 (TypeScript + WebGL2)",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "selftest": "tsx scripts/selftest.ts"
+  },
+  "devDependencies": {
+    "puppeteer-core": "^23.10.4",
+    "tsx": "4.19.2",
+    "typescript": "5.6.3",
+    "vite": "5.4.11"
+  }
+}
