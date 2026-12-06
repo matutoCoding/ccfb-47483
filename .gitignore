@@ -16,3 +16,10 @@ node_modules/
 __pycache__/
 .venv/
 venv/
+
+# 验证/构建产物
+dist/
+scripts/.core-smoke.mjs
+scripts/*.log
+scripts/selftest-report.json
+scripts/shots/
